@@ -1,0 +1,7 @@
+.env 
+.venv/ 
+data/raw/ 
+data/clean/price_rows.csv 
+logs/ 
+__pycache__/ 
+.ipynb_checkpoints/
